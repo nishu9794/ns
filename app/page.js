@@ -1,65 +1,198 @@
+'use client'
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.js file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <main className="min-h-screen bg-gray-100">
+      {/* Hero Section */}
+      <section className="max-w-6xl mx-auto px-6 py-16">
+        <div className="grid md:grid-cols-2 gap-10 items-center">
+          
+          {/* Left Content */}
+          <div>
+            <h1 className="text-5xl font-bold text-gray-900 mb-4">
+              Hi, I'm Shivam Srivastava
+            </h1>
+
+            <h2 className="text-2xl font-semibold text-blue-600 mb-4">
+              MERN Stack Web Developer
+            </h2>
+
+            <p className="text-gray-600 text-lg leading-relaxed mb-6">
+              I am a passionate Web Developer currently pursuing MCA and
+              completed my BCA. I specialize in building modern and
+              responsive web applications using the MERN Stack
+              (MongoDB, Express.js, React.js, and Node.js).
+            </p>
+
+            <div className="flex gap-4">
+              <button  className="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">
+                <Link href="/contact" className="text-white">
+                  Contact Me
+                </Link>
+              </button>
+
+              <button  className="border border-blue-600 text-blue-600 px-6 py-3 rounded-lg hover:bg-green-400  transition" >
+                             <Link
+  href="https://github.com/nishu9794"
+  target="_blank"
+  className="ml-2 text-sm font-medium text-blue-600 hover:text-2xl"
+>
+  projects
+</Link>
+              </button>
+ 
+            </div>
+          </div>
+
+          {/* Right Image */}
+          <div className="flex justify-center">
+            <Image
+              src="/a.jpg" // Place your image in public folder
+              alt="Shivam"
+              width={350}
+              height={350}
+              className="rounded-full border-4 border-blue-600 shadow-xl object-cover hover:scale-105 transition-transform duration-300 cursor-pointer hover: botder-rounded-50%"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* About Section */}
+      <section className="bg-white py-16">
+        <div className="max-w-5xl mx-auto px-6">
+          <h2 className="text-4xl font-bold  text-black text-center mb-8">
+            About Me
+          </h2>
+
+          <p className="text-lg text-gray-600 text-center leading-relaxed">
+            I am a dedicated web developer with strong knowledge of
+            JavaScript, React.js, Node.js, Express.js, MongoDB, and
+            Next.js. I enjoy creating fast, scalable, and user-friendly
+            web applications. My goal is to continuously learn new
+            technologies and build impactful digital products.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      {/* Education Section */}
+      <section className="py-16 bg-gray-50">
+        <div className="max-w-5xl mx-auto px-6">
+          <h2 className="text-4xl text-black font-bold text-center mb-10">
+            Education
+          </h2>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="bg-white p-6 rounded-xl shadow">
+              <h3 className="text-2xl font-semibold mb-2  text-black">
+                Bachelor of Computer Applications (BCA)
+              </h3>
+              <p className="text-gray-600">
+                Completed graduation in Computer Applications with a
+                strong foundation in programming and web development.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-xl shadow">
+              <h3 className="text-2xl font-semibold mb-2  text-black">
+                Master of Computer Applications (MCA)
+              </h3>
+              <p className="text-gray-600">
+                Currently pursuing MCA to enhance my technical and
+                software development skills.
+              </p>
+            </div>
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+
+      {/* Skills Section */}
+      <section className="py-16 bg-white">
+        <div className="max-w-5xl mx-auto px-6">
+          <h2 className="text-4xl font-bold text-center mb-10  text-black">
+            Skills
+          </h2>
+
+          <div className="flex flex-wrap justify-center gap-4">
+            {[
+              "HTML",
+              "CSS",
+              "JavaScript",
+              "React.js",
+              "Next.js",
+              "Node.js",
+              "Express.js",
+              "MongoDB",
+              "Tailwind CSS",
+              "Git",
+            ].map((skill) => (
+              <span
+                key={skill}
+                className="bg-blue-100 text-blue-700 px-5 py-2 rounded-full font-medium"
+              >
+                {skill}
+              </span>
+            ))}
+          </div>
+        </div>
+      </section>
+<section className="py-16 bg-gray-50">
+
+         {/* CTA Section */}
+                <div className="mt-20 text-center bg-blue-600 text-white p-10 rounded-3xl">
+                    <h2 className="text-3xl font-bold mb-4">
+                        Gallery
+                    </h2>
+                    <p className="mb-6 text-lg">
+                        some memory.
+                    </p>
+                    <button className="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
+                        <Link href="/photo" className="text-blue-600">
+                            View Gallery
+                        </Link>
+                    </button>
+                </div>
+</section>
+      {/* Projects Section */}
+      <section className="py-16 bg-gray-50">
+        <div className="max-w-6xl mx-auto px-6">
+          <h2 className="text-4xl  text-black font-bold text-center mb-10">
+            My Projects
+          </h2>
+
+          <div className="grid md:grid-cols-3 gap-6">
+            <div className="bg-white p-6 rounded-xl shadow">
+              <h3 className="text-xl font-semibold  text-black mb-2">
+                Airbnd clone
+              </h3>
+              <p className="text-gray-600">
+                Built using Node.js, Express, MongoDB, EJS, Passport.js,
+                and Bootstrap.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-xl shadow">
+              <h3 className="text-xl font-semibold mb-2  text-black">
+                Quickard
+              </h3>
+              <p className="text-gray-600">
+                JWT-based Login & Signup system with secure
+                authentication.e-commarce website 
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-xl shadow">
+              <h3 className="text-xl font-semibold  text-black mb-2">
+                Grocey Store
+              </h3>
+              <p className="text-gray-600">
+                 where you can buy fresh vegitable 
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
   );
 }
