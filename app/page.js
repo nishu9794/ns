@@ -46,7 +46,7 @@ export default function Home() {
           {/* Right Image */}
           <div className="flex justify-center">
             <Image
-              src="/a.jpg" // Place your image in public folder
+              src="/m.jpg" // Place your image in public folder
               alt="Shivam"
               width={350}
               height={350}
