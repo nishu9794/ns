@@ -1,13 +1,10 @@
 import Image from "next/image";
 
 const images = [
-  { src: "/k.jpg", span: "row-span-2" },
+ 
   { src: "/m.jpg", span: "row-span-1" },
   { src: "/n.jpg", span: "row-span-1" },
-  { src: "/c.jpg", span: "row-span-2" },
-  { src: "/o.jpg", span: "row-span-1" },
-  { src: "/q.jpg", span: "row-span-1" },
-   { src: "/r.jpg", span: "row-span-1" },
+  
 ];
 
 export default function Page() {

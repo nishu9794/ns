@@ -103,7 +103,7 @@ const page = () => {
                 <div>
                   <h3 className="font-semibold text-lg  text-black">Address</h3>
                   <p className="text-gray-600">
-                    sohnag, salmepur, deoria , India
+                    Noida, Uttar Pradesh, India
                   </p>
                 </div>
               </div>

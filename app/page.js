@@ -20,10 +20,7 @@ export default function Home() {
             </h2>
 
             <p className="text-gray-600 text-lg leading-relaxed mb-6">
-              I am a passionate Web Developer currently pursuing MCA and
-              completed my BCA. I specialize in building modern and
-              responsive web applications using the MERN Stack
-              (MongoDB, Express.js, React.js, and Node.js).
+             I am an aspiring Software Engineer and Full-Stack MERN Developer with expertise in building scalable, responsive web applications using MongoDB, Express.js, React.js, and Node.js. I have recently completed my Master of Computer Applications (MCA) and enjoy developing secure, high-performance web solutions with RESTful APIs, JWT authentication, and modern UI technologies. I also leverage AI-assisted development tools like ChatGPT and GitHub Copilot to accelerate development, optimize code quality, and enhance productivity.
             </p>
 
             <div className="flex gap-4">
@@ -35,7 +32,7 @@ export default function Home() {
 
               <button  className="border border-blue-600 text-blue-600 px-6 py-3 rounded-lg hover:bg-green-400  transition" >
                              <Link
-  href="https://github.com/nishu9794"
+  href="https://quickart-nine.vercel.app/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAcGRvZgJleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAafUUAlNqJd_wZWxl_L7M7CSLcVirm-jhiD1gkQB_G1Q84O65WKwoBzq2-tTxA_aem_fvYdW-0F7Qfhz9FOQCSTgg"
   target="_blank"
   className="ml-2 text-sm font-medium text-blue-600 hover:text-2xl"
 >
@@ -99,7 +96,7 @@ export default function Home() {
                 Master of Computer Applications (MCA)
               </h3>
               <p className="text-gray-600">
-                Currently pursuing MCA to enhance my technical and
+                Recently completed MCA to enhance my technical and
                 software development skills.
               </p>
             </div>
@@ -126,6 +123,9 @@ export default function Home() {
               "MongoDB",
               "Tailwind CSS",
               "Git",
+              "Ai tools chatgpt",
+              "GitHub",
+
             ].map((skill) => (
               <span
                 key={skill}

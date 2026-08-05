@@ -33,7 +33,7 @@ export default function page() {
            </div>
           <p className="text-gray-700 leading-8 text-lg mb-6 mt-5">
             Hello! I'm <span className="font-semibold">Shivam Srivastava</span>,
-            a passionate MERN Stack Developer currently pursuing my
+            a passionate MERN Stack Developer currently completed my
             Master of Computer Applications (MCA). I completed my
             Bachelor of Computer Applications (BCA) and have a strong
             interest in modern web technologies and software development.
@@ -68,7 +68,7 @@ export default function page() {
                   Master of Computer Applications (MCA)
                 </h4>
                 <p className="text-gray-600">
-                  Currently Pursuing
+                  Completed
                 </p>
               </div>
 
